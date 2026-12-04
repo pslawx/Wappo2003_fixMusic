@@ -30,4 +30,7 @@ By default, the script creates `<original_name>_patched.jar` in the same folder 
 ## Notes & Sharing Guidelines
 
 - **Constant Pool UTF-8 constraints:** Because the patcher replaces UTF-8 entries directly inside the class file's *Constant Pool*, it is designed for compatible classes (such as *Wappo 1*) where the replacement strings match the expected byte layout.
-- **Copyright compliance:** Do not distribute copyrighted `.jar` files, ROMs, or game assets in your repository. Share only the script, documentation, and your own code so users can patch their local copies legally and safely.
+
+## Soundfonts
+In case you really Sant to revive Siemens sounds
+https://3.onj.me/phonetones/Software%20and%20Soundbanks/Soundbanks/Beatnik%20mobileBAE/SF2/
