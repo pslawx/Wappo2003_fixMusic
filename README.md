@@ -1,7 +1,7 @@
 # Wappo2003_fixMusic
 Wappo is not playing music on JL-mod? This should fix it
 
-# J2ME MIDI Patcher (`patch_j2me_midi.py`)
+# J2ME MIDI Patcher (`patch_wappo2003_midi.py`)
 
 A Python script that extracts a J2ME `.jar` archive, patches proprietary Siemens media calls (`com.siemens.mp.media`) in the target class to standard Java ME MMAPI (`javax.microedition.media`), optionally updates `MIDP-1.0` to `MIDP-2.0` in the manifest, and repacks the patched `.jar` file.
 
@@ -12,10 +12,10 @@ A Python script that extracts a J2ME `.jar` archive, patches proprietary Siemens
 
 ## Basic Usage
 
-Open a terminal in the directory containing `patch_j2me_midi.py` and pass the path to your original `.jar` file:
+Open a terminal in the directory containing `patch_wappo2003_midi.py` and pass the path to your original `.jar` file:
 
 ```bash
-python patch_j2me_midi.py "Wappo 1 (2003).jar"
+python patch_wappo2003_midi.py "Wappo 1 (2003).jar"
 ```
 
 By default, the script creates `<original_name>_patched.jar` in the same folder as the input file, leaving the original archive untouched and cleaning up temporary files automatically.
